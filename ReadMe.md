@@ -3,6 +3,7 @@
 ## 📌 What is GraphQL?
 
 GraphQL is a query language for APIs developed by Facebook. It allows clients to request exactly the data they need through a single endpoint.
+Unlike a traditional REST API, where multiple endpoints return fixed data structures, GraphQL enables clients to specify the shape and structure of the response.
 
 **Key Features:**
 - Single endpoint for all data
@@ -75,5 +76,3 @@ GraphQL is a query language for APIs developed by Facebook. It allows clients to
 8. ✅ Monitor query performance
 
 ---
-
-**Built with ❤️ using Bun.js**
